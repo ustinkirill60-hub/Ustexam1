@@ -21,7 +21,6 @@ namespace LinqToObjectsTasks
             return $"Name: {Name}, Age: {Age}";
         }
     }
-
             Console.WriteLine("=== Задача 16: Проверка наличия элемента ===");
             Task16_Contains();
             Console.WriteLine();
