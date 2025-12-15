@@ -1,0 +1,4 @@
+D:\Projects\Popov№1\PopovExam№1\PopovExam№1\obj\Debug\net10.0\PopovExam№1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Popov№1\PopovExam№1\PopovExam№1\obj\Debug\net10.0\PopovExam№1.AssemblyInfoInputs.cache
+D:\Projects\Popov№1\PopovExam№1\PopovExam№1\obj\Debug\net10.0\PopovExam№1.AssemblyInfo.cs
+D:\Projects\Popov№1\PopovExam№1\PopovExam№1\obj\Debug\net10.0\PopovExam№1.csproj.CoreCompileInputs.cache
